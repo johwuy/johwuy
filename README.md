@@ -19,3 +19,5 @@ Previously:
 - **UC Irvine Student Center** — Web Developer, building and maintaining web experiences and internal tools for the Student Center.
 
 I enjoy working on ambiguous engineering problems, understanding how systems behave under load and failure, and building useful systems from end to end.
+
+I write about software engineering, system design, and AI-assisted development at [johnnywu.net](https://johnnywu.net/).
